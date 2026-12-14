@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://elqessoouar.com/:path*",
+      "permanent": true
+    }
+  ]
+}
