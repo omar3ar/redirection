@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/:path*",
-      "destination": "https://drinas.elqessoouar.com/:path*",
+      "destination": "https://drinas.elqessoouar.com",
       "permanent": true
     }
   ]
